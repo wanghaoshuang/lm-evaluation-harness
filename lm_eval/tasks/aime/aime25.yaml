@@ -16,7 +16,6 @@ metric_list:
     higher_is_better: true
 generation_kwargs:
   until:
-    - "Question:"
     - "</s>"
     - "<|im_end|>"
     - "<|eot_id|>"
